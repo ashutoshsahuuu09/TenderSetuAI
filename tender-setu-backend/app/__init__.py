@@ -1,0 +1,1 @@
+"""TenderSetu backend application."""
